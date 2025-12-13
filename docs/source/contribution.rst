@@ -90,4 +90,7 @@ reviewed. To submit code, follow these steps:
       with.
    -  Once all comments are addressed, the reviewer will give an LGTM (‘looks good to me’) and merge the PR.
 
+ hurray!!!
 Congratulations, you have successfully contributed to Project EvalAI!
+
+
